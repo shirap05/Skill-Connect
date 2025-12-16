@@ -1,0 +1,109 @@
+[
+  {
+    "name": "yamini priya",
+    "email": "yaminipriyamr@gmail.com",
+    "username": "yamini",
+    "password": "$2b$10$CtZUb.6RMIykvOwgl/UqbemctqdV0.NMIYvclVVqceK5a9gzCWU8K",
+    "interests": [
+      "Programming",
+      "Design",
+      "art"
+    ],
+    "level": "undergraduate"
+  },
+  {
+    "name": "shiraptini",
+    "email": "shiraptini@gmail.com",
+    "username": "shiraptini",
+    "password": "$2b$10$MCN.i/zlhf/NDSV5lbpyc.Zyp9GyeTq9HZMLSIlNeIQOOlni7gCi6",
+    "interests": [
+      "Cooking",
+      "dance",
+      "playing"
+    ],
+    "level": "professional"
+  },
+  {
+    "name": "sakthi priya",
+    "email": "sakthi@gmail.com",
+    "username": "sakthipriya",
+    "password": "$2b$10$nQZFQRg5FJo8TrnvWMOG4uDA3onLUbPdYLJSRIyUmt8vVYge2cqV.",
+    "interests": [
+      "swimming",
+      "web development",
+      "art"
+    ],
+    "level": "high-school"
+  },
+  {
+    "name": "rishvan kumar",
+    "email": "rishvan@gmail.com",
+    "username": "rishvan",
+    "password": "$2b$10$PH0EEK8JrydJPzf94s2zyeeybq9o/ETm49VHrosrQDjWNv6QmIxCe",
+    "interests": [
+      "data analysis",
+      "web development",
+      "art"
+    ],
+    "level": "high-school"
+  },
+  {
+    "name": "Shivani shree",
+    "email": "shivanishree@gmail.com",
+    "username": "shivani",
+    "password": "$2b$10$IB2CX12E6vv9RAiMwfRhsO4WQmBbW33GFTb5mFctQyGoaZHF5T3g6",
+    "interests": [
+      "data analysis",
+      "web development",
+      "art"
+    ],
+    "level": "high-school",
+    "activeCourses": [
+      {
+        "id": "course-webdev",
+        "title": "Complete Web Development Bootcamp",
+        "duration": "12 Weeks",
+        "progress": 0,
+        "score": null
+      },
+      {
+        "id": "course-uiux",
+        "title": "UI/UX Design Masterclass",
+        "duration": "8 Weeks",
+        "progress": 0,
+        "score": null
+      },
+      {
+        "id": "course-datasci",
+        "title": "Data Science with Python",
+        "duration": "10 Weeks",
+        "progress": 0,
+        "score": null
+      },
+      {
+        "id": "course-spanish",
+        "title": "Spanish for Beginners",
+        "duration": "4 Weeks",
+        "progress": 0,
+        "score": null
+      },
+      {
+        "id": "course-mobile",
+        "title": "Mobile App Development",
+        "duration": "6 Weeks",
+        "progress": 0,
+        "score": null
+      },
+      {
+        "id": "course-digital",
+        "title": "Digital Marketing Mastery",
+        "duration": "5 Weeks",
+        "progress": 0,
+        "score": null
+      }
+    ],
+    "completedCourses": [],
+    "averageScore": 0,
+    "certificates": []
+  }
+]

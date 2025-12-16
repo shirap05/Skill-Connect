@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKILL CONNECT - Learn & Teach Together</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="bi bi-lightning-charge-fill me-2"></i>SKILL CONNECT
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="project.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="browseCoursesPage.html"
+                >Browse Courses</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="teacherLoginPage.html">Teacher Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="studentLoginPage.html">Student Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="aboutPage.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Student Dashboard -->
+    <div id="student-dashboard-page" class="page">
+      <div class="container dashboard-container">
+        <div class="dashboard-header">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <h2>Student Dashboard</h2>
+              <p class="text-muted">
+                Welcome back, <span id="student-name">Jane Smith</span>
+              </p>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <button
+                class="btn btn-primary"
+                onclick="window.location.href='browseCoursesPage.html';"
+              >
+                <i class="bi bi-search me-2"></i>Browse Courses
+              </button>
+              <button class="btn btn-outline-secondary ms-2" onclick="logout()">
+                <i class="bi bi-box-arrow-right me-2"></i>Logout
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-3">
+            <div class="stat-card">
+              <div class="stat-number" id="active-courses-count">0</div>
+              <div class="stat-label">Active Courses</div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="stat-card">
+              <div class="stat-number" id="completed-courses-count">0</div>
+              <div class="stat-label">Completed Courses</div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="stat-card">
+              <div class="stat-number" id="average-score">0%</div>
+              <div class="stat-label">Average Score</div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="stat-card">
+              <div class="stat-number" id="certificates-count">0</div>
+              <div class="stat-label">Certificates Earned</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <div class="col-md-8">
+            <div class="dashboard-card">
+              <h4 class="mb-4">My Courses</h4>
+              <div class="course-card">
+                <div class="course-body">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="course-title">Web Development Fundamentals</h5>
+                      <div class="course-meta">
+                        <span><i class="bi bi-person me-1"></i> John Doe</span>
+                        <span><i class="bi bi-clock me-1"></i> 8 Weeks</span>
+                        <span
+                          ><i class="bi bi-star-fill text-warning me-1"></i>
+                          4.9</span
+                        >
+                      </div>
+                    </div>
+                    <button
+                      class="btn btn-sm btn-primary"
+                      onclick="window.location.href='courseDetailsPage.html';"
+                    >
+                      Continue Learning
+                    </button>
+                  </div>
+                  <div class="progress-container">
+                    <div class="d-flex justify-content-between mb-1">
+                      <span>Course Progress</span>
+                      <span>65%</span>
+                    </div>
+                    <div class="progress">
+                      <div class="progress-bar" style="width: 65%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="course-card">
+                <div class="course-body">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="course-title">UI/UX Design Basics</h5>
+                      <div class="course-meta">
+                        <span
+                          ><i class="bi bi-person me-1"></i> Sarah Johnson</span
+                        >
+                        <span><i class="bi bi-clock me-1"></i> 6 Weeks</span>
+                        <span
+                          ><i class="bi bi-star-fill text-warning me-1"></i>
+                          4.8</span
+                        >
+                      </div>
+                    </div>
+                    <button
+                      class="btn btn-sm btn-primary"
+                      onclick="window.location.href='courseDetailsPage.html';"
+                    >
+                      Continue Learning
+                    </button>
+                  </div>
+                  <div class="progress-container">
+                    <div class="d-flex justify-content-between mb-1">
+                      <span>Course Progress</span>
+                      <span>40%</span>
+                    </div>
+                    <div class="progress">
+                      <div class="progress-bar" style="width: 40%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="dashboard-card">
+              <h4 class="mb-4">Upcoming Sessions</h4>
+              <div class="list-group">
+                <a href="#" class="list-group-item list-group-item-action">
+                  <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1">Web Development - Class 5</h6>
+                    <small>Today, 3:00 PM</small>
+                  </div>
+                  <p class="mb-1">CSS Grid and Flexbox</p>
+                  <small>with John Doe</small>
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                  <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1">UI/UX Design - Class 3</h6>
+                    <small>Tomorrow, 2:00 PM</small>
+                  </div>
+                  <p class="mb-1">Color Theory and Typography</p>
+                  <small>with Sarah Johnson</small>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <div class="col-md-6">
+            <div class="dashboard-card">
+              <h4 class="mb-4">Recent Quiz Scores</h4>
+              <div class="score-card">
+                <div class="score-header">
+                  <h5>Web Development - Quiz 3</h5>
+                  <span class="badge bg-success">Completed</span>
+                </div>
+                <div class="score-value">85%</div>
+                <div class="score-details">
+                  <div class="score-detail">
+                    <div class="score-detail-value">17/20</div>
+                    <div class="score-detail-label">Correct Answers</div>
+                  </div>
+                  <div class="score-detail">
+                    <div class="score-detail-value">15 min</div>
+                    <div class="score-detail-label">Time Taken</div>
+                  </div>
+                  <div class="score-detail">
+                    <div class="score-detail-value">Rank #3</div>
+                    <div class="score-detail-label">Leaderboard</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="dashboard-card">
+              <h4 class="mb-4">Learning Progress</h4>
+              <canvas id="progressChart" width="400" height="200"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- JS -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+      let progressChartInstance = null;
+
+      const username = localStorage.getItem("username");
+      if (!username) {
+        window.location.href = "studentLoginPage.html"; // redirect if not logged in
+      }
+      const API_BASE = "http://localhost:3000";
+
+      // --- Add sample courses dynamically ---
+      const sampleCourses = [
+        {
+          id: "course-webdev",
+          title: "Complete Web Development Bootcamp",
+          duration: "12 Weeks",
+          progress: 0,
+        },
+        {
+          id: "course-uiux",
+          title: "UI/UX Design Masterclass",
+          duration: "8 Weeks",
+          progress: 0,
+        },
+        {
+          id: "course-datasci",
+          title: "Data Science with Python",
+          duration: "10 Weeks",
+          progress: 0,
+        },
+        {
+          id: "course-mobile",
+          title: "Mobile App Development",
+          duration: "6 Weeks",
+          progress: 0,
+        },
+        {
+          id: "course-digital",
+          title: "Digital Marketing Mastery",
+          duration: "5 Weeks",
+          progress: 0,
+        },
+        {
+          id: "course-spanish",
+          title: "Spanish for Beginners",
+          duration: "4 Weeks",
+          progress: 0,
+        },
+      ];
+
+      async function addSampleCourses(username) {
+        for (let course of sampleCourses) {
+          try {
+            await fetch(`${API_BASE}/student/${username}/add-course`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(course),
+            });
+          } catch (err) {
+            console.error("Error adding course:", err);
+          }
+        }
+
+        // Reload dashboard after courses are added
+        setTimeout(() => loadDashboard(), 500);
+      }
+
+      addSampleCourses(username);
+
+      // Load dashboard data
+      async function loadDashboard() {
+        if (!username) return (window.location.href = "studentLoginPage.html");
+
+        try {
+          const res = await fetch(`${API_BASE}/dashboard/student/${username}`);
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.message);
+
+          // Update stats
+          document.getElementById("student-name").textContent = data.name;
+          document.getElementById("active-courses-count").textContent =
+            data.activeCourses.length;
+          document.getElementById("completed-courses-count").textContent =
+            data.completedCourses.length;
+          document.getElementById("average-score").textContent =
+            data.averageScore + "%";
+          document.getElementById("certificates-count").textContent =
+            data.certificates.length;
+
+          renderActiveCourses(data.activeCourses);
+          renderCompletedCourses(data.completedCourses);
+          renderProgressChart(data.completedCourses);
+        } catch (err) {
+          console.error(err);
+          alert("Failed to load dashboard: " + err.message);
+        }
+      }
+
+      // Render Active Courses
+      function renderActiveCourses(courses) {
+        const container =
+          document.getElementById("active-courses-container") ||
+          createCoursesContainer("Active Courses", "active-courses-container");
+        container.innerHTML = "";
+
+        courses.forEach((course) => {
+          const card = document.createElement("div");
+          card.className = "course-card mb-3";
+          card.innerHTML = `
+      <div class="course-body">
+        <div class="d-flex justify-content-between align-items-start">
+          <div>
+            <h5 class="course-title">${course.title}</h5>
+            <div class="course-meta">
+              <span><i class="bi bi-clock me-1"></i> ${course.duration}</span>
+            </div>
+          </div>
+          <button class="btn btn-sm btn-primary" onclick="continueCourse('${course.id}')">
+            Continue Learning
+          </button>
+        </div>
+        <div class="progress-container mt-2">
+          <div class="d-flex justify-content-between mb-1">
+            <span>Course Progress</span>
+            <span>${course.progress}%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" style="width: ${course.progress}%"></div>
+          </div>
+        </div>
+      </div>
+    `;
+          container.appendChild(card);
+        });
+      }
+
+      // Render Completed Courses
+      function renderCompletedCourses(courses) {
+        const container =
+          document.getElementById("completed-courses-container") ||
+          createCoursesContainer(
+            "Completed Courses",
+            "completed-courses-container"
+          );
+        container.innerHTML = "";
+
+        courses.forEach((course) => {
+          const card = document.createElement("div");
+          card.className = "course-card mb-3";
+          card.innerHTML = `
+      <div class="course-body">
+        <h5>${course.title}</h5>
+        <p>Score: ${course.score}%</p>
+      </div>
+    `;
+          container.appendChild(card);
+        });
+      }
+
+      // Helper: Create courses container dynamically if not exists
+      function createCoursesContainer(title, id) {
+        const row = document.createElement("div");
+        row.className = "row mt-4";
+        row.innerHTML = `<div class="col-12"><h4>${title}</h4><div id="${id}"></div></div>`;
+        document.querySelector(".dashboard-container").appendChild(row);
+        return document.getElementById(id);
+      }
+
+      // Continue Learning button
+      function continueCourse(courseId) {
+        window.location.href = `courseDetailsPage.html?courseId=${courseId}`;
+      }
+
+      // Render progress chart
+      function renderProgressChart(completedCourses) {
+        const ctx = document.getElementById("progressChart").getContext("2d");
+
+        // Destroy previous chart if exists
+        if (progressChartInstance) {
+          progressChartInstance.destroy();
+        }
+
+        const labels = completedCourses.map((c) => c.title);
+        const data = completedCourses.map((c) => c.score);
+
+        progressChartInstance = new Chart(ctx, {
+          type: "bar",
+          data: {
+            labels,
+            datasets: [
+              {
+                label: "Score %",
+                data,
+                backgroundColor: "rgba(54, 162, 235, 0.6)",
+              },
+            ],
+          },
+          options: {
+            scales: { y: { beginAtZero: true, max: 100 } },
+          },
+        });
+      }
+
+      // Logout function
+      function logout() {
+        localStorage.removeItem("username");
+        window.location.href = "studentLoginPage.html";
+      }
+
+      // Initialize dashboard
+      loadDashboard();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "maheshwari",
+    "email": "maheshwari@gmail.com",
+    "username": "maheshwari",
+    "password": "$2b$10$dv1mvROifTRjBgMKt0P0cOGimABhxQQX5jcTwkJR3AdAIoZYZa4VC",
+    "expertise": [
+      "Webdevelopment",
+      "Java",
+      "C",
+      "Object Oriented Programming",
+      "React",
+      "Competitive Coding"
+    ],
+    "years": "10",
+    "qualification": "phd",
+    "bio": "hi, i am a good teacher with good experience",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  },
+  {
+    "name": "Anusha N",
+    "email": "anusha@gmail.com",
+    "username": "anusha",
+    "password": "$2b$10$MGMXAsdgIBWtBdDVPl6vXuUZ8UkY82/xVj8T0RLPMgYGRYg9wtWN2",
+    "expertise": [
+      "computer networks",
+      "operating systems"
+    ],
+    "qualification": "professional",
+    "bio": "hello i am good teacher",
+    "years": "15",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  },
+  {
+    "name": "Sandhya M",
+    "email": "sandhya@gmail.com",
+    "username": "sandhya",
+    "password": "$2b$10$2VnDsO.F8XxSGEKk.GeJkOozFn0Kp/Uwx12LShdaCUEw1wuGcisyG",
+    "expertise": [
+      "Webdevelopment",
+      "Java",
+      "C",
+      "Object Oriented Programming",
+      "React",
+      "Competitive Coding"
+    ],
+    "qualification": "phd",
+    "bio": "hi im a good teacher",
+    "years": "8",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  },
+  {
+    "name": "divyabanu",
+    "email": "divya@gmail.com",
+    "username": "divya",
+    "password": "$2b$10$HNYHotb/dYJzmQcR92WTJeXKXTAjyIPLcG7u6YQ8ANJSvyK3SLjZu",
+    "expertise": [
+      "Webdevelopment",
+      "Java",
+      "C",
+      "Object Oriented Programming",
+      "React",
+      "Competitive Coding"
+    ],
+    "qualification": "phd",
+    "bio": "hi hello",
+    "years": "5",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  },
+  {
+    "name": "sandy",
+    "email": "sandy@gmail.com",
+    "username": "sandy",
+    "password": "$2b$10$82Xz/Y0M7jOM9GDhaWw5NeFiGqoNqVO67MkMARF7NcQNJgTm.mLki",
+    "expertise": [],
+    "qualification": "bachelors",
+    "bio": "hello",
+    "years": "3",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  },
+  {
+    "name": "braveen",
+    "email": "braveen@gmail.com",
+    "username": "braveen",
+    "password": "$2b$10$9LGeQEohAzWeyc3Oiy/HOucSLspwOAtqsxgehjdcaKrOkgOXD6gCW",
+    "expertise": [
+      "Webdevelopment",
+      "Java",
+      "C",
+      "Object Oriented Programming",
+      "React",
+      "Competitive Coding"
+    ],
+    "qualification": "masters",
+    "bio": "hi hello",
+    "years": "3",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  },
+  {
+    "name": "magesh",
+    "email": "magesh@gmail.com",
+    "username": "magesh",
+    "password": "$2b$10$AetwFxQ6YBUsVky.s9XE2udoVEQjHizhd5HtklEsdOy0NXP9CYr46",
+    "expertise": [
+      "Webdevelopment",
+      "Java",
+      "C",
+      "Object Oriented Programming",
+      "React",
+      "Competitive Coding"
+    ],
+    "qualification": "masters",
+    "bio": "jhkj",
+    "years": "4",
+    "activeCourses": [],
+    "totalStudents": 0,
+    "averageRating": 0,
+    "monthlyEarnings": 0,
+    "messages": [],
+    "courseStats": []
+  }
+]

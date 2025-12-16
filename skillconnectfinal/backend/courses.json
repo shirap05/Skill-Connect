@@ -1,0 +1,373 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Web Development Bootcamp",
+    "instructorName": "John Doe",
+    "instructorUsername": "johndoe",
+    "category": "Programming",
+    "level": "Beginner",
+    "durationWeeks": 12,
+    "price": 49.99,
+    "description": "Learn HTML, CSS, JavaScript, Node.js and more in this comprehensive web development course.",
+    "courseContent": [
+      "HTML & CSS",
+      "JavaScript Basics",
+      "Node.js & Express",
+      "Database Integration"
+    ],
+    "learningObjectives": [
+      "Build full-stack web applications",
+      "Understand frontend & backend integration"
+    ],
+    "prerequisites": [
+      "Basic computer knowledge"
+    ],
+    "image": "webdev.jpg",
+    "schedule": {
+      "startDate": "01-12-2025",
+      "classTime": "10:00 AM",
+      "frequency": "Mon-Wed-Fri",
+      "maxStudents": 50
+    },
+    "rating": 4.9,
+    "icon": "fas fa-code"
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Design Masterclass",
+    "instructorName": "Sarah Johnson",
+    "instructorUsername": "sarahj",
+    "category": "Design",
+    "level": "Intermediate",
+    "durationWeeks": 8,
+    "price": 39.99,
+    "description": "Master the principles of user interface and user experience design with hands-on projects.",
+    "courseContent": [
+      "UI Principles",
+      "UX Research",
+      "Wireframing & Prototyping",
+      "Design Tools"
+    ],
+    "learningObjectives": [
+      "Design user-friendly interfaces",
+      "Conduct UX research"
+    ],
+    "prerequisites": [
+      "Basic design knowledge"
+    ],
+    "image": "uiux.jpg",
+    "schedule": {
+      "startDate": "05-12-2025",
+      "classTime": "02:00 PM",
+      "frequency": "Tue-Thu",
+      "maxStudents": 30
+    },
+    "rating": 4.8,
+    "icon": "fas fa-palette"
+  },
+  {
+    "id": 3,
+    "title": "Data Science with Python",
+    "instructorName": "Michael Chen",
+    "instructorUsername": "michaelc",
+    "category": "Programming",
+    "level": "Advanced",
+    "durationWeeks": 10,
+    "price": 59.99,
+    "description": "Learn data analysis, visualization, and machine learning with Python from scratch.",
+    "courseContent": [
+      "Python Basics",
+      "Data Analysis with Pandas",
+      "Data Visualization",
+      "Machine Learning"
+    ],
+    "learningObjectives": [
+      "Analyze datasets",
+      "Build ML models using Python"
+    ],
+    "prerequisites": [
+      "Python Basics",
+      "Statistics Fundamentals"
+    ],
+    "image": "datascience.jpg",
+    "schedule": {
+      "startDate": "10-12-2025",
+      "classTime": "11:00 AM",
+      "frequency": "Mon-Wed-Fri",
+      "maxStudents": 40
+    },
+    "rating": 4.7,
+    "icon": "fas fa-database"
+  },
+  {
+    "id": 4,
+    "title": "Mobile App Development",
+    "instructorName": "David Lee",
+    "instructorUsername": "davidl",
+    "category": "Programming",
+    "level": "Intermediate",
+    "durationWeeks": 6,
+    "price": 54.99,
+    "description": "Build native mobile apps for iOS and Android using React Native framework.",
+    "courseContent": [
+      "React Native Basics",
+      "UI Components",
+      "API Integration",
+      "Deployment"
+    ],
+    "learningObjectives": [
+      "Create cross-platform mobile apps",
+      "Publish apps on App Store and Play Store"
+    ],
+    "prerequisites": [
+      "JavaScript Basics",
+      "React Knowledge"
+    ],
+    "image": "mobileapp.jpg",
+    "schedule": {
+      "startDate": "12-12-2025",
+      "classTime": "04:00 PM",
+      "frequency": "Mon-Wed",
+      "maxStudents": 35
+    },
+    "rating": 4.6,
+    "icon": "fas fa-mobile-alt"
+  },
+  {
+    "id": 5,
+    "title": "Digital Marketing Mastery",
+    "instructorName": "Emily Wilson",
+    "instructorUsername": "emilyw",
+    "category": "Business",
+    "level": "Beginner",
+    "durationWeeks": 5,
+    "price": 44.99,
+    "description": "Learn SEO, social media marketing, content marketing, and paid advertising strategies.",
+    "courseContent": [
+      "SEO Basics",
+      "Social Media Marketing",
+      "Content Creation",
+      "Paid Ads"
+    ],
+    "learningObjectives": [
+      "Create marketing campaigns",
+      "Improve brand visibility online"
+    ],
+    "prerequisites": [
+      "None"
+    ],
+    "image": "digitalmarketing.jpg",
+    "schedule": {
+      "startDate": "15-12-2025",
+      "classTime": "01:00 PM",
+      "frequency": "Tue-Thu",
+      "maxStudents": 40
+    },
+    "rating": 4.8,
+    "icon": "fas fa-chart-line"
+  },
+  {
+    "id": 6,
+    "title": "Spanish for Beginners",
+    "instructorName": "Maria Garcia",
+    "instructorUsername": "mariag",
+    "category": "Language",
+    "level": "Beginner",
+    "durationWeeks": 8,
+    "price": 29.99,
+    "description": "Start your Spanish learning journey with interactive lessons and real-world practice.",
+    "courseContent": [
+      "Spanish Basics",
+      "Grammar & Vocabulary",
+      "Conversational Skills",
+      "Cultural Insights"
+    ],
+    "learningObjectives": [
+      "Communicate in basic Spanish",
+      "Understand Spanish culture"
+    ],
+    "prerequisites": [
+      "None"
+    ],
+    "image": "spanish.jpg",
+    "schedule": {
+      "startDate": "20-12-2025",
+      "classTime": "03:00 PM",
+      "frequency": "Mon-Wed-Fri",
+      "maxStudents": 25
+    },
+    "rating": 4.9,
+    "icon": "fas fa-language"
+  },
+  {
+    "id": 7,
+    "title": "C Programming Fundamentals",
+    "instructorName": "Shivani",
+    "instructorUsername": "shivani",
+    "category": "Programming",
+    "level": "Beginner",
+    "durationWeeks": 8,
+    "price": 39.99,
+    "description": "Learn the basics of C programming — from variables and loops to pointers and memory management. This course builds a strong foundation for systems programming and embedded development.",
+    "learningObjectives": [
+      "Understand basic C syntax and data types",
+      "Use loops, conditionals, and functions effectively",
+      "Work with arrays, strings, and pointers",
+      "Understand memory allocation and file handling",
+      "Build small console-based C programs"
+    ],
+    "prerequisites": [
+      "Basic understanding of computers",
+      "No prior programming experience required"
+    ],
+    "image": null,
+    "schedule": {
+      "startDate": "2025-10-27",
+      "classTime": "23:11",
+      "frequency": "Weekly",
+      "maxStudents": 25
+    },
+    "rating": 0,
+    "icon": "fas fa-book"
+  },
+  {
+    "id": 8,
+    "title": "Database Management Systems",
+    "instructorName": "Anusha N",
+    "instructorUsername": "anusha",
+    "category": "Programming",
+    "level": "Intermediate",
+    "durationWeeks": 8,
+    "price": 29.99,
+    "description": "Learn the concepts, design, and implementation of modern database systems. This course covers relational models, SQL, normalization, transactions, and database architecture with hands-on exercises.",
+    "learningObjectives": [
+      "Understand core database concepts and architecture",
+      "Write and optimize SQL queries",
+      "Apply normalization techniques for database design",
+      "Learn about transactions and concurrency control",
+      "Work with real database systems like MySQL or PostgreSQL"
+    ],
+    "prerequisites": [
+      "Basic knowledge of programming",
+      "Familiarity with data structures concepts"
+    ],
+    "image": null,
+    "schedule": {
+      "startDate": "2025-10-29",
+      "classTime": "00:52",
+      "frequency": "Bi-weekly",
+      "maxStudents": 28
+    },
+    "rating": 0,
+    "icon": "fas fa-book"
+  },
+  {
+    "id": 9,
+    "title": "English",
+    "instructorName": "Sandhya M",
+    "instructorUsername": "sandhya",
+    "category": "Language",
+    "level": "Beginner",
+    "durationWeeks": 7,
+    "price": 80.99,
+    "description": "Learn the language English clearly and speak fluently.",
+    "learningObjectives": [
+      "Understand core database concepts and architecture",
+      "Write and optimize SQL queries",
+      "Apply normalization techniques for database design",
+      "Learn about transactions and concurrency control",
+      "Work with real database systems like MySQL or PostgreSQL"
+    ],
+    "prerequisites": [
+      "Basic knowledge of programming",
+      "Familiarity with data structures concepts"
+    ],
+    "image": null,
+    "schedule": {
+      "startDate": "2025-10-27",
+      "classTime": "01:25",
+      "frequency": "Bi-weekly",
+      "maxStudents": 8
+    },
+    "rating": 0,
+    "icon": "fas fa-book"
+  },
+  {
+    "id": 13,
+    "title": "painting",
+    "instructorName": "divyabanu",
+    "instructorUsername": "divya",
+    "category": "Design",
+    "description": "good ",
+    "level": "Beginner",
+    "durationWeeks": 5,
+    "price": 0.4,
+    "learningObjectives": [
+      "this is good"
+    ],
+    "prerequisites": [
+      "nothing"
+    ],
+    "image": null,
+    "schedule": {
+      "startDate": "2025-10-27",
+      "classTime": "08:51",
+      "frequency": "Bi-weekly",
+      "maxStudents": 12
+    },
+    "rating": 0,
+    "icon": "fas fa-book"
+  },
+  {
+    "id": 14,
+    "title": "mobile programming",
+    "instructorName": "Sandhya M",
+    "instructorUsername": "sandhya",
+    "category": "Music",
+    "description": "hii",
+    "level": "Intermediate",
+    "durationWeeks": 3,
+    "price": 0.22,
+    "learningObjectives": [
+      "hileeljlkfkjn"
+    ],
+    "prerequisites": [
+      "lskjflk"
+    ],
+    "image": null,
+    "schedule": {
+      "startDate": "2025-10-27",
+      "classTime": "14:08",
+      "frequency": "Weekly",
+      "maxStudents": 15
+    },
+    "rating": 0,
+    "icon": "fas fa-book"
+  },
+  {
+    "id": 15,
+    "title": "art and craft",
+    "instructorName": "Sandhya M",
+    "instructorUsername": "sandhya",
+    "category": "Design",
+    "description": "ghgh",
+    "level": "Beginner",
+    "durationWeeks": 15,
+    "price": 0.13,
+    "learningObjectives": [
+      "hgjhg"
+    ],
+    "prerequisites": [
+      "ghg"
+    ],
+    "image": null,
+    "schedule": {
+      "startDate": "2025-10-27",
+      "classTime": "14:32",
+      "frequency": "Weekly",
+      "maxStudents": 9
+    },
+    "rating": 0,
+    "icon": "fas fa-book"
+  }
+]

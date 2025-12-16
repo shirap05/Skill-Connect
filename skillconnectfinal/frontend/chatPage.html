@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKILL CONNECT - Learn & Teach Together</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .user-avatar {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background-color: #007bff;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 16px;
+        text-transform: uppercase;
+        flex-shrink: 0; /* ← add this line */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="bi bi-lightning-charge-fill me-2"></i>SKILL CONNECT
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="project.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="browseCoursesPage.html"
+                >Browse Courses</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="teacherLoginPage.html">Teacher Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="studentLoginPage.html">Student Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="aboutPage.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Chat Page -->
+    <div id="chat-page" class="page">
+      <div class="container dashboard-container">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="dashboard-card">
+              <h4 class="mb-4">Messages</h4>
+              <div class="list-group">
+                <a
+                  href="#"
+                  class="list-group-item list-group-item-action active"
+                >
+                  <div class="d-flex align-items-center">
+                    <div class="user-avatar me-3">SC</div>
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Shiraptini</h6>
+                      <p class="mb-0 text-muted small">
+                        Can you explain the concept of hoisting?
+                      </p>
+                    </div>
+                    <div class="text-end">
+                      <small class="text-muted">2:30 PM</small>
+                      <span class="badge bg-primary ms-2">2</span>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                  <div class="d-flex align-items-center">
+                    <div class="user-avatar me-3">DB</div>
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Divyabanu</h6>
+                      <p class="mb-0 text-muted small">
+                        Thanks for the additional resources!
+                      </p>
+                    </div>
+                    <div class="text-end">
+                      <small class="text-muted">Yesterday</small>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                  <div class="d-flex align-items-center">
+                    <div class="user-avatar me-3">P</div>
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Priya</h6>
+                      <p class="mb-0 text-muted small">
+                        When is the next class?
+                      </p>
+                    </div>
+                    <div class="text-end">
+                      <small class="text-muted">2 days ago</small>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-8">
+            <div class="chat-container">
+              <div class="chat-header">
+                <div class="d-flex align-items-center">
+                  <div class="user-avatar me-3">JD</div>
+                  <div>
+                    <h5 class="mb-0">Shiraptini</h5>
+                    <small>Web Development Fundamentals</small>
+                  </div>
+                </div>
+                <div class="ms-auto">
+                  <button class="btn btn-sm btn-light me-2">
+                    <i class="bi bi-telephone"></i>
+                  </button>
+                  <button
+                    class="btn btn-sm btn-light"
+                    onclick="window.location.href='videoCallPage.html';"
+                  >
+                    <i class="bi bi-camera-video"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="chat-messages" id="chatMessages">
+                <div class="message">
+                  <div class="message-bubble">
+                    Hi! I have a question about the JavaScript concepts we
+                    discussed in class.
+                  </div>
+                </div>
+                <div class="message sent">
+                  <div class="message-bubble">
+                    Sure, I'd be happy to help! What's your question?
+                  </div>
+                </div>
+                <div class="message">
+                  <div class="message-bubble">
+                    Can you explain the concept of hoisting in JavaScript?
+                  </div>
+                </div>
+                <div class="message sent">
+                  <div class="message-bubble">
+                    Hoisting is a JavaScript mechanism where variables and
+                    function declarations are moved to the top of their
+                    containing scope during the compilation phase, before the
+                    code is executed.
+                  </div>
+                </div>
+                <div class="message sent">
+                  <div class="message-bubble">
+                    For example, you can use a function before it's declared in
+                    your code because of hoisting. However, only declarations
+                    are hoisted, not initializations.
+                  </div>
+                </div>
+                <div class="message">
+                  <div class="message-bubble">
+                    That makes sense! Thank you for the explanation.
+                  </div>
+                </div>
+              </div>
+
+              <div class="chat-input">
+                <input
+                  type="text"
+                  id="chatInput"
+                  placeholder="Type a message..."
+                />
+                <button id="sendBtn" onclick="sendMessage()">
+                  <i class="bi bi-send"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script>
+      const chats = {
+        Shiraptini: [
+          {
+            sender: "them",
+            text: "Hi! I have a question about JavaScript concepts.",
+          },
+          {
+            sender: "me",
+            text: "Sure, I'd be happy to help! What's your question?",
+          },
+          { sender: "them", text: "Can you explain the concept of hoisting?" },
+          {
+            sender: "me",
+            text: "Hoisting is when declarations move to the top before execution.",
+          },
+        ],
+        Divyabanu: [
+          { sender: "them", text: "Thanks for the additional resources!" },
+          { sender: "me", text: "Glad they helped!" },
+        ],
+        Priya: [
+          { sender: "them", text: "When is the next class?" },
+          { sender: "me", text: "Tomorrow at 4 PM!" },
+        ],
+      };
+
+      let currentUser = "Shiraptini";
+
+      function renderChat(user) {
+        const chatMessages = document.querySelector(".chat-messages");
+        chatMessages.innerHTML = "";
+        chats[user].forEach((msg) => {
+          const messageDiv = document.createElement("div");
+          messageDiv.classList.add("message");
+          if (msg.sender === "me") messageDiv.classList.add("sent");
+
+          const bubble = document.createElement("div");
+          bubble.classList.add("message-bubble");
+          bubble.textContent = msg.text;
+
+          messageDiv.appendChild(bubble);
+          chatMessages.appendChild(messageDiv);
+        });
+
+        document.querySelector(".chat-header h5").textContent = user;
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+
+      function sendMessage() {
+        const input = document.getElementById("chatInput");
+        const text = input.value.trim();
+        if (text === "") return;
+        chats[currentUser].push({ sender: "me", text });
+        input.value = "";
+        renderChat(currentUser);
+      }
+
+      // Handle user switching
+      document.querySelectorAll(".list-group-item").forEach((item) => {
+        item.addEventListener("click", function (e) {
+          e.preventDefault();
+          document
+            .querySelectorAll(".list-group-item")
+            .forEach((el) => el.classList.remove("active"));
+          this.classList.add("active");
+
+          currentUser =
+            this.querySelector("h6, .mb-1")?.textContent.trim() ||
+            this.textContent.trim();
+          renderChat(currentUser);
+        });
+      });
+
+      // Press Enter to send
+      document
+        .getElementById("chatInput")
+        .addEventListener("keypress", function (e) {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            sendMessage();
+          }
+        });
+
+      // Initial chat load
+      renderChat(currentUser);
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
